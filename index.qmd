@@ -12,6 +12,7 @@ listing:
   sort: false
 ---
 
+:::: {.content-hidden when-profile="skewt"}
 ```{=html}
 <div class="storm">
   <img src="images/supercell-2400.jpg"
@@ -23,6 +24,18 @@ listing:
 <div class="dbz" role="img" aria-label="Radar reflectivity colour scale from 5 to 70 dBZ"></div>
 <div class="dbz-ticks" aria-hidden="true"><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span><span>35</span><span>40</span><span>45</span><span>50</span><span>55</span><span>60</span><span>65</span><span>70</span></div>
 ```
+::::
+
+:::: {.content-visible when-profile="skewt"}
+```{=html}
+<figure class="skewt-hero">
+  <svg id="skewt" role="img" aria-label="Skew-T diagram of the ERA5 profile at La Bisbal d'Empordà on 30 August 2022 at 15 UTC, with a very warm, moist surface layer and a large area of CAPE."></svg>
+</figure>
+<p class="storm-caption"><span>ERA5 profile at La Bisbal d'Empordà, 30 August 2022, 15 UTC: one hour before 12 cm hail fell.</span> <span class="key key-t">Temperature</span> <span class="key key-td">Dewpoint</span> <span class="key key-p">Most-unstable parcel</span> <span class="key key-cape">CAPE</span></p>
+<script src="js/sounding.js"></script>
+<script src="js/skewt.js" defer></script>
+```
+::::
 
 ::::: wrap
 

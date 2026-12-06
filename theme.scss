@@ -1,34 +1,34 @@
 /*-- scss:defaults --*/
 
 // Palette, sampled from the shelf-cloud photograph
-$shelf:     #2B3138;  // cloud base: body text
-$shelf-2:   #56616C;  // secondary text
-$overcast:  #F2F4F5;  // page background
-$cloud:     #FFFFFF;  // raised surfaces
-$haze:      #D3D9DE;  // rules and borders
-$sky:       #1D5C8C;  // links and focus
+$shelf:     #2B3138 !default;  // cloud base: body text
+$shelf-2:   #56616C !default;  // secondary text
+$overcast:  #F2F4F5 !default;  // page background
+$cloud:     #FFFFFF !default;  // raised surfaces
+$haze:      #D3D9DE !default;  // rules and borders
+$sky:       #1D5C8C !default;  // links and focus
 
-$body-bg: $overcast;
-$body-color: $shelf;
-$body-secondary-color: $shelf-2;
-$link-color: $sky;
-$link-hover-color: darken($sky, 12%);
-$primary: $sky;
-$border-color: $haze;
+$body-bg: $overcast !default;
+$body-color: $shelf !default;
+$body-secondary-color: $shelf-2 !default;
+$link-color: $sky !default;
+$link-hover-color: darken($sky, 12%) !default;
+$primary: $sky !default;
+$border-color: $haze !default;
 
-$font-family-sans-serif: "Archivo", "Helvetica Neue", Arial, sans-serif;
-$headings-font-family: $font-family-sans-serif;
-$font-size-root: 17px;
-$line-height-base: 1.6;
-$headings-font-weight: 700;
-$headings-line-height: 1.15;
-$headings-color: $shelf;
+$font-family-sans-serif: "Archivo", "Helvetica Neue", Arial, sans-serif !default;
+$headings-font-family: $font-family-sans-serif !default;
+$font-size-root: 17px !default;
+$line-height-base: 1.6 !default;
+$headings-font-weight: 700 !default;
+$headings-line-height: 1.15 !default;
+$headings-color: $shelf !default;
 
-$footer-bg: $overcast;
-$footer-fg: $shelf-2;
+$footer-bg: $overcast !default;
+$footer-fg: $shelf-2 !default;
 
-$toc-color: $shelf-2;
-$toc-active-border: $sky;
+$toc-color: $shelf-2 !default;
+$toc-active-border: $sky !default;
 
 /*-- scss:rules --*/
 
