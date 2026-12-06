@@ -1,0 +1,32 @@
+---
+title: "Publicaciones"
+subtitle: "Artículos revisados por pares y capítulos de libro"
+include-in-header:
+  - text: <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+listing:
+  id: pubs
+  contents: ../data/publications.yml
+  template: ../_templates/publications.ejs
+  sort: false
+  template-params:
+    summary: "{n} artículos revisados por pares desde {y}, {f} de ellos como primer autor."
+    first: "Primer autor"
+    all: "Todos"
+    filterLabel: "Filtrar por tema"
+    chapters: "Capítulos de libro y actas"
+    topics:
+      convection: "Convección severa"
+      attribution: "Cambio climático"
+      tropical: "Ciclones tropicales"
+      mediterranean: "Ciclones mediterráneos"
+      modelling: "Modelización numérica"
+---
+
+::: {#pubs}
+:::
+
+Perfiles completos en
+[{{< ai google-scholar >}} Google Scholar](https://scholar.google.com/citations?user=UHzcEtEAAAAJ),
+[{{< ai orcid >}} ORCID](https://orcid.org/0000-0003-2457-9793),
+[Scopus](https://www.scopus.com/authid/detail.uri?authorId=57435464300) y
+[Web of Science](https://www.webofscience.com/wos/author/record/OUI-9468-2025).

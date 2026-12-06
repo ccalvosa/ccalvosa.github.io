@@ -1,0 +1,74 @@
+---
+title: "Charlas y medios"
+subtitle: "Conferencias invitadas, congresos y cobertura en prensa"
+---
+
+## Conferencias invitadas
+
+::: entries
+- [mar. 2026]{.when} **Human-induced climate change amplification on storm dynamics in Valencia's 2024 catastrophic flash flood**
+  [Servicio Meteorológico Nacional (SMN), Buenos Aires (Argentina)]{.where}
+- [mar. 2026]{.when} **¿Está el cambio climático reforzando los eventos extremos en España? Granizo gigante de Girona 2022 e inundaciones de València 2024**
+  [Ciclo de Coloquios DCAO, Universidad de Buenos Aires, Argentina]{.where}
+- [mar. 2026]{.when} **Human-induced climate change amplification on storm dynamics in Valencia's 2024 catastrophic flash flood**
+  [Universidad de León]{.where}
+- [feb. 2026]{.when} **Human-induced climate change amplification on storm dynamics in Valencia's 2024 catastrophic flash flood**
+  [Seminarios Científico-Técnicos CIDE-CSIC, Moncada, Valencia]{.where}
+- [feb. 2026]{.when} **¿Está el cambio climático reforzando los eventos extremos en España?**
+  [Charlas del IPE-CSIC, Zaragoza]{.where}
+- [nov. 2025]{.when} **¿Está el cambio climático reforzando los eventos extremos en España?**
+  [XXXI Jornades de Meteorologia Eduard Fontserè, Institut d'Estudis Catalans, Barcelona]{.where}
+- [nov. 2025]{.when} **Storm dynamics-based attribution to the Valencia's deadly floods**
+  [Máster en Meteorología y Geofísica, Universidad Complutense de Madrid]{.where}
+- [may. 2025]{.when} **Storm dynamics-based attribution to the Valencia's deadly floods**
+  [Máster en Meteorología, Universitat de Barcelona]{.where}
+:::
+
+## Congresos
+
+41 contribuciones en congresos internacionales y nacionales (32 internacionales
+y 9 nacionales), con 17 comunicaciones orales, dos de ellas invitadas (EGU 2025
+y AEC 2025), y 9 pósteres como presentador.
+
+Entre ellos, el 5th Workshop on Convective Organization (Brasil, 2026), la
+Asamblea General de la EGU (2020–2025), el EMS Annual Meeting (2024–2025), la
+European Conference on Severe Storms (2023, 2025), el AGU Fall Meeting (2023),
+los congresos de la AEC, las Jornadas Científicas de la AME y los talleres de
+MedCyclones. La lista completa está en mi [CV](../files/CarlosCalvoSancho_CV.pdf).
+
+## En los medios {#media}
+
+El estudio de atribución de la DANA de Valencia publicado en 2026 en
+*Nature Communications* tuvo una amplia cobertura nacional e internacional.
+
+### Prensa internacional
+
+- **Bloomberg**: [Climate Change Made Deadly Valencia Floods More Intense](https://www.bloomberg.com/news/articles/2026-02-17/climate-change-made-deadly-valencia-floods-more-intense) (17 feb. 2026)
+- **Scientific American**: [How Climate Change Made Deadly Floods in Spain Even Worse](https://www.scientificamerican.com/article/how-climate-change-made-deadly-floods-in-spain-even-worse/) (feb. 2026)
+- **Le Figaro**: [Pluies intenses, crues dévastatrices : l'impact du réchauffement climatique dans les inondations à Valence](https://www.lefigaro.fr/sciences/pluies-intenses-crues-devastatrices-l-impact-du-rechauffement-climatique-dans-les-inondations-a-valence-20260217) (17 feb. 2026)
+- **La Repubblica**: [Le alluvioni di Valencia del 2024 amplificate dall'impatto umano sul clima](https://www.repubblica.it/green-and-blue/2026/02/17/news/le_alluvioni_di_valencia_del_2024_amplificate_dall_impatto_umano_sul_clima-425164916/) (17 feb. 2026)
+- **Euronews**: [Valencia's deadly flood still haunts Spain. Would it have happened in a fossil fuel-free world?](https://www.euronews.com/green/2026/02/19/valencias-deadly-flood-still-haunts-spain-would-it-have-happened-in-a-fossil-fuel-free-wor) (19 feb. 2026)
+- **France 24**: [El cambio climático contribuyó a intensificar las inundaciones en Valencia](https://www.france24.com/es/minuto-a-minuto/20260217-el-cambio-clim%C3%A1tico-contribuy%C3%B3-a-intensificar-las-inundaciones-en-la-ciudad-espa%C3%B1ola-de-valencia-en-2024) (17 feb. 2026)
+
+### Prensa española
+
+- **El País**: [Dentro de la tormenta más monstruosa: así disparó el cambio climático la DANA de Valencia](https://elpais.com/clima-y-medio-ambiente/2026-02-17/dentro-de-la-tormenta-mas-monstruosa-asi-disparo-el-cambio-climatico-la-dana-de-valencia.html) (17 feb. 2026)
+- **El Mundo**: [Cambio climático y DANA de Valencia](https://www.elmundo.es/ciencia-y-salud/ciencia/2026/02/17/69936574e4d4d867068b45a4.html) (17 feb. 2026)
+- **La Vanguardia**: [Cambio climático incrementó un 21% la intensidad de las lluvias en la DANA](https://www.lavanguardia.com/natural/20260217/11468643/cambio-climatico-incremento-21-intensidad-lluvias-dana-valencia.html) (17 feb. 2026)
+- **El Confidencial**: [AEMET, DANA y cambio climático](https://www.elconfidencial.com/espana/2026-02-19/aemet-dana-cambio-climatico-1qrt_4305942/) (19 feb. 2026)
+- **Xataka**: [Radiografía perfecta del monstruo meteorológico: así multiplicó el cambio climático la devastación de la DANA](https://www.xataka.com/ecologia-y-naturaleza/radiografia-perfecta-monstruo-meteorologico-asi-multiplico-cambio-climatico-devastacion-dana-valencia) (feb. 2026)
+
+### Televisión y radio
+
+- **RTVE**: [Cambio climático aumentó la intensidad de la DANA de Valencia, según estudio del CSIC](https://www.rtve.es/noticias/20260217/cambio-climatico-aumento-intensidad-dana-valencia-segun-estudio-del-csic/16942443.shtml) (17 feb. 2026)
+- **Cadena SER**: [Científicos españoles prueban cómo el cambio climático amplificó la DANA de Valencia](https://cadenaser.com/nacional/2026/02/17/cientificos-espanoles-prueban-como-el-cambio-climatico-amplifico-la-dana-de-valencia-fue-mas-fuerte-y-afecto-a-mas-territorio-cadena-ser/) (17 feb. 2026)
+- **Onda Cero**: [Demuestran que la lluvia caída en la DANA de Valencia fue 21% más intensa por el cambio climático](https://www.ondacero.es/noticias/sociedad/demuestran-que-lluvia-caida-dana-valencia-fue-21-mas-intensa-cambio-climatico_20260218699547702f00a04688144198.html) (18 feb. 2026)
+
+### Institucional
+
+- **CSIC**: [El cambio climático aumentó un 55% la extensión de la zona afectada por la DANA de Valencia](https://www.csic.es/es/actualidad-del-csic/el-cambio-climatico-aumento-un-55-la-extension-de-la-zona-afectada-por-la-dana-de-valencia) (17 feb. 2026)
+- **AEMET**: [Nota de prensa sobre el estudio de Nature Communications](https://www.aemet.es/es/noticias/2026/02/nature_dana) (17 feb. 2026)
+- **Nature Asia**: [Climate widened Valencia flood footprint](https://www.natureasia.com/en/info/press-releases/detail/9238) (17 feb. 2026)
+- **BOE**: [Mención en el Boletín Oficial del Estado](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3810)
+- **Agencia SINC**: [El cambio climático agravó la DANA de Valencia y aumentó un 55% su extensión](https://www.agenciasinc.es/Noticias/El-cambio-climatico-agravo-la-DANA-de-Valencia-y-aumento-un-55-su-extension)
+- **EFE Verde**: [Cambio climático e intensidad de lluvias DANA Valencia](https://efeverde.com/cambio-climatico-lluvia-dana-valencia/)

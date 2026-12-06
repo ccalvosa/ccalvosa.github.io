@@ -3,7 +3,11 @@ project:
   output-dir: docs
   render:
     - "*.qmd"
-    - "!README.md"
+    - "es/*.qmd"
+  resources:
+    - js/site.js
+    - images/supercell-1200.jpg
+    - files/CarlosCalvoSancho_CV.pdf
 
 website:
   title: "Carlos Calvo-Sancho"
@@ -11,38 +15,32 @@ website:
   site-url: "https://ccalvosa.github.io"
   repo-url: "https://github.com/ccalvosa/ccalvosa.github.io"
   favicon: favicon.png
-
-  navbar:
-    left:
-      - href: index.qmd
-        text: Home
-      - href: about.qmd
-        text: About
-      - href: research.qmd
-        text: Research
-      - href: posts/index.qmd
-        text: Blog
+  search: false
+  page-footer:
+    left: "© 2026 Carlos Calvo-Sancho"
     right:
       - icon: envelope
         href: "mailto:carlos.calvo@csic.es"
+        aria-label: Email
       - icon: github
         href: "https://github.com/ccalvosa"
+        aria-label: GitHub
       - icon: linkedin
         href: "https://www.linkedin.com/in/ccalvos"
-      - icon: twitter
+        aria-label: LinkedIn
+      - icon: twitter-x
         href: "https://twitter.com/meteozgz"
-
-  page-footer:
-    left: "© 2026 Carlos Calvo-Sancho"
-    right: "Built with [Quarto](https://quarto.org)"
+        aria-label: X
 
 format:
   html:
-    theme:
-      light: cosmo
-    css: styles.css
+    theme: theme.scss
     toc: false
-    smooth-scroll: true
+    smooth-scroll: false
+    anchor-sections: false
+    link-external-newwindow: false
     include-in-header:
       - text: |
-          <script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap">

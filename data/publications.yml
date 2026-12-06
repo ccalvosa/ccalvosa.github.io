@@ -1,0 +1,211 @@
+# Publications database. The Publications pages (EN/ES) and the home page
+# are generated from this file.
+#
+# Fields
+#   title    paper title
+#   authors  full author list; your own name is bolded automatically
+#   year     publication year
+#   venue    journal or book
+#   details  volume, issue, pages / article number
+#   doi      DOI without https://doi.org/ (leave empty if none)
+#   first    true if you are first author
+#   kind     article | chapter
+#   topics   any of: convection, tropical, attribution, modelling, mediterranean
+#   featured true to show it on the home page (keep it to 3)
+#
+# To add a paper: copy an entry, edit it, and re-render the site.
+
+- title: "Human-induced climate change amplification on storm dynamics in Valencia's 2024 catastrophic flash flood"
+  authors: "Calvo-Sancho, C., Díaz-Fernández, J., González-Alemán, J. J., Halifa-Marín, A., Miglietta, M. M., Azorín-Molina, C., Prein, A. F., Montoro-Mendoza, A., Bolgiani, P., Morata, A., & Martín, M. L."
+  year: 2026
+  venue: "Nature Communications"
+  details: "17, 1492"
+  doi: "10.1038/s41467-026-68929-9"
+  first: true
+  kind: article
+  topics: [convection, attribution, modelling]
+  featured: true
+
+- title: "Strengthening of favorable environments for North Atlantic tropical cyclogenesis in midlatitudes in a warmer climate"
+  authors: "Montoro-Mendoza, A., Calvo-Sancho, C., González-Alemán, J. J., Díaz-Fernández, J., Bolgiani, P., & Martín, M. L."
+  year: 2026
+  venue: "npj Climate and Atmospheric Science"
+  details: "9, 45"
+  doi: "10.1038/s41612-025-01317-0"
+  first: false
+  kind: article
+  topics: [tropical, attribution]
+  featured: true
+
+- title: "Cost-benefit analysis of the nesting approach in HARMONIE-AROME for a supercell outbreak case study"
+  authors: "Díaz-Fernández, J., Calvo-Sancho, C., López-Reyes, M., Bolgiani, P., González-Alemán, J. J., Morata, A., Santos-Muñoz, D., & Martín, M. L."
+  year: 2026
+  venue: "Atmospheric Research"
+  details: "334, 108774"
+  doi: "10.1016/j.atmosres.2026.108774"
+  first: false
+  kind: article
+  topics: [convection, modelling]
+
+- title: "Dynamic forcing behind Hurricane Lidia's rapid intensification"
+  authors: "López-Reyes, M., Martín, M. L., Calvo-Sancho, C., & González-Alemán, J. J."
+  year: 2026
+  venue: "Weather and Climate Dynamics"
+  details: "7, 523–545"
+  doi: "10.5194/wcd-7-523-2026"
+  first: false
+  kind: article
+  topics: [tropical]
+
+- title: "Effect of complex orography on numerical simulations of a downburst event in Spain"
+  authors: "Díaz-Fernández, J., Calvo-Sancho, C., Bolgiani, P., Sastre, M., López-Reyes, M., Fernández-González, S., & Martín, M. L."
+  year: 2025
+  venue: "Atmospheric Research"
+  details: "314, 107821"
+  doi: "10.1016/j.atmosres.2024.107821"
+  first: false
+  kind: article
+  topics: [convection, modelling]
+
+- title: "The crucial representation of deep convection for the cyclogenesis of Medicane Ianos"
+  authors: "Pantillon, F., Davolio, S., Avolio, E., Calvo-Sancho, C., Carrió, D. S., Dafis, S., Flaounas, E., Gentile, E. S., González-Alemán, J. J., Gray, S., Miglietta, M. M., Patlakas, P., Pytharoulis, I., Ricard, D., Ricchi, A., & Sanchez, C."
+  year: 2024
+  venue: "Weather and Climate Dynamics"
+  details: "5, 1187–1205"
+  doi: "10.5194/wcd-5-1187-2024"
+  first: false
+  kind: article
+  topics: [mediterranean, modelling]
+
+- title: "Environments conductive to tropical transitions in the North Atlantic: Anthropogenic climate change influence study"
+  authors: "Montoro-Mendoza, A., Calvo-Sancho, C., González-Alemán, J. J., Díaz-Fernández, J., Bolgiani, P., Sastre, M., Moreno-Chamarro, E., & Martín, M. L."
+  year: 2024
+  venue: "Atmospheric Research"
+  details: "310, 107609"
+  doi: "10.1016/j.atmosres.2024.107609"
+  first: false
+  kind: article
+  topics: [tropical, attribution]
+
+- title: "Remote interactions between tropical cyclones: The case of Hurricane Michael and Leslie's high predictability uncertainty"
+  authors: "López-Reyes, M., González-Alemán, J. J., Calvo-Sancho, C., Bolgiani, P., Sastre, M., & Martín, M. L."
+  year: 2024
+  venue: "Atmospheric Research"
+  details: "311, 107697"
+  doi: "10.1016/j.atmosres.2024.107697"
+  first: false
+  kind: article
+  topics: [tropical, modelling]
+
+- title: "Major role of marine heatwave and anthropogenic climate change on a giant hail event in Spain"
+  authors: "Martín, M. L., Calvo-Sancho, C., Taszarek, M., González-Alemán, J. J., Montoro-Mendoza, A., Díaz-Fernández, J., Bolgiani, P., Sastre, M., & Martín, Y."
+  year: 2024
+  venue: "Geophysical Research Letters"
+  details: "51(6), e2023GL107632"
+  doi: "10.1029/2023GL107632"
+  first: false
+  kind: article
+  topics: [convection, attribution]
+  featured: true
+
+- title: "On the precursor environments to mountain lee wave clouds in central Iberia under CMIP6 projections"
+  authors: "Díaz-Fernández, J., Calvo-Sancho, C., Bolgiani, P., González-Alemán, J. J., Farrán, J. I., Sastre, M., & Martín, M. L."
+  year: 2024
+  venue: "Atmosphere"
+  details: "15(1), 128"
+  doi: "10.3390/atmos15010128"
+  first: false
+  kind: article
+  topics: [attribution]
+
+- title: "Assessing the performance of the HARMONIE-AROME and WRF-ARW numerical models in North Atlantic tropical transitions"
+  authors: "Calvo-Sancho, C., Quitián-Hernández, L., González-Alemán, J. J., Bolgiani, P., Santos-Muñoz, D., & Martín, M. L."
+  year: 2023
+  venue: "Atmospheric Research"
+  details: "291, 106801"
+  doi: "10.1016/j.atmosres.2023.106801"
+  first: true
+  kind: article
+  topics: [tropical, modelling]
+
+- title: "Assessment of HARMONIE-AROME in the simulation of the convective activity associated to a subtropical transition using satellite data"
+  authors: "Calvo-Sancho, C., Quitián-Hernández, L., Bolgiani, P., González-Alemán, J. J., Santos-Muñoz, D., & Martín, M. L."
+  year: 2023
+  venue: "Atmospheric Research"
+  details: "290, 106794"
+  doi: "10.1016/j.atmosres.2023.106794"
+  first: true
+  kind: article
+  topics: [tropical, modelling]
+
+- title: "Horizontal kinetic energy analysis of tropical transition simulations with the WRF and HARMONIE-AROME models"
+  authors: "Calvo-Sancho, C., Bolgiani, P., Subias, A., Sastre, M., González-Alemán, J. J., & Martín, M. L."
+  year: 2023
+  venue: "Quarterly Journal of the Royal Meteorological Society"
+  details: "149(756), 2655–2677"
+  doi: "10.1002/qj.4523"
+  first: true
+  kind: article
+  topics: [tropical, modelling]
+
+- title: "Supercell convective environments in Spain based on ERA5: hail and non-hail differences"
+  authors: "Calvo-Sancho, C., Díaz-Fernández, J., Martín, Y., Bolgiani, P., Sastre, M., González-Alemán, J. J., Santos-Muñoz, D., Farrán, J. I., & Martín, M. L."
+  year: 2022
+  venue: "Weather and Climate Dynamics"
+  details: "3(3), 1021–1036"
+  doi: "10.5194/wcd-3-1021-2022"
+  first: true
+  kind: article
+  topics: [convection]
+
+- title: "An environmental synoptic analysis of tropical transitions in the central and Eastern North Atlantic"
+  authors: "Calvo-Sancho, C., González-Alemán, J. J., Bolgiani, P., Santos-Muñoz, D., Farrán, J. I., & Martín, M. L."
+  year: 2022
+  venue: "Atmospheric Research"
+  details: "278, 106353"
+  doi: "10.1016/j.atmosres.2022.106353"
+  first: true
+  kind: article
+  topics: [tropical]
+
+- title: "Wind kinetic energy climatology and effective resolution for the ERA5 reanalysis"
+  authors: "Bolgiani, P., Calvo-Sancho, C., Díaz-Fernández, J., Quitián-Hernández, L., Sastre, M., Santos-Muñoz, D., Farrán, J. I., González-Alemán, J. J., Valero, F., & Martín, M. L."
+  year: 2022
+  venue: "Climate Dynamics"
+  details: "59(3-4), 737–752"
+  doi: "10.1007/s00382-022-06154-y"
+  first: false
+  kind: article
+  topics: [modelling]
+
+# Book chapters and proceedings
+
+- title: "Evolución del calentamiento en la transición tropical del huracán Ophelia"
+  authors: "Calvo-Sancho, C., Rotunno, R., Montoro-Mendoza, A., González-Alemán, J. J., López-Reyes, M., & Martín, M. L."
+  year: 2025
+  venue: "Cambio climático y sociedad: de la ciencia básica a los servicios climáticos (Luna, M. Y. & González-Rouco, F., Eds.), AEC & AEMET"
+  details: "pp. 67–74"
+  doi: ""
+  first: true
+  kind: chapter
+  topics: [tropical]
+
+- title: "Proyecciones futuras de los precursores de ondas de montaña en la sierra de Guadarrama utilizando modelos climáticos de CMIP6"
+  authors: "Díaz-Fernández, J., Calvo-Sancho, C., Bolgiani, P., Farrán Martín, J. I., Luna Rico, Y., & Martín, M. L."
+  year: 2025
+  venue: "Cambio climático y sociedad: de la ciencia básica a los servicios climáticos (Luna, M. Y. & González-Rouco, F., Eds.), AEC & AEMET"
+  details: "pp. 9–20"
+  doi: ""
+  first: false
+  kind: chapter
+  topics: [attribution]
+
+- title: "Identificación y distribución temporal de transiciones tropicales en el Océano Atlántico Norte"
+  authors: "Calvo-Sancho, C., González-Alemán, J. J., Luna, M. Y., Bolgiani, P., et al."
+  year: 2022
+  venue: "Retos del cambio climático: impactos, mitigación y adaptación (Martí Ezpeleta, A. et al., Eds.), AEC & AEMET"
+  details: "pp. 423–431"
+  doi: ""
+  first: true
+  kind: chapter
+  topics: [tropical]

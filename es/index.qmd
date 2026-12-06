@@ -1,0 +1,85 @@
+---
+pagetitle: "Carlos Calvo-Sancho · Tormentas severas y cambio climático"
+description: "Investigador postdoctoral en el CIDE-CSIC especializado en convección severa y cambio climático."
+page-layout: custom
+title-block-style: none
+body-classes: home
+listing:
+  id: featured
+  contents: ../data/publications.yml
+  template: ../_templates/featured.ejs
+  sort: false
+---
+
+```{=html}
+<div class="storm">
+  <img src="../images/supercell-2400.jpg"
+       srcset="../images/supercell-1200.jpg 1200w, ../images/supercell-2400.jpg 2400w"
+       sizes="100vw" width="2400" height="652"
+       alt="Una tormenta con una nube en repisa baja y una cortina de precipitación sobre campos llanos; el sol se cuela bajo la base de la nube.">
+  <p class="credit">Foto: Carlos Calvo-Sancho</p>
+</div>
+<div class="dbz" role="img" aria-label="Escala de colores de reflectividad radar de 5 a 70 dBZ"></div>
+<div class="dbz-ticks" aria-hidden="true"><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span><span>35</span><span>40</span><span>45</span><span>50</span><span>55</span><span>60</span><span>65</span><span>70</span></div>
+```
+
+::::: wrap
+
+:::: intro
+
+```{=html}
+<h1 class="name">Carlos Calvo&#8209;Sancho</h1>
+```
+
+::: {}
+[Estudio cómo el cambio climático está transformando las tormentas severas, desde las supercélulas y el granizo gigante hasta los reventones y las inundaciones repentinas, en España y en todo el Mediterráneo.]{.statement}
+:::
+
+::: {}
+[**Investigador postdoctoral Juan de la Cierva** en el Centro de Investigaciones sobre Desertificación (CIDE, CSIC-UV-GVA), Valencia]{.role}
+
+::: links
+- [<i class="bi bi-envelope" aria-hidden="true"></i>carlos.calvo@csic.es](mailto:carlos.calvo@csic.es)
+- [{{< ai google-scholar >}}Google Scholar](https://scholar.google.com/citations?user=UHzcEtEAAAAJ)
+- [{{< ai orcid >}}ORCID](https://orcid.org/0000-0003-2457-9793)
+- [<i class="bi bi-github" aria-hidden="true"></i>GitHub](https://github.com/ccalvosa)
+- [<i class="bi bi-twitter-x" aria-hidden="true"></i>@meteozgz](https://twitter.com/meteozgz)
+:::
+:::
+
+::::
+
+:::: band
+## Artículos recientes
+
+::: {}
+::: {#featured}
+:::
+
+[Todas las publicaciones](publications.qmd)
+:::
+::::
+
+:::: band
+## En los medios
+
+::: {}
+Nuestro estudio de 2026 en *Nature Communications* mostró que el cambio climático
+de origen humano aumentó un 21% la intensidad de la lluvia en la DANA de Valencia
+de octubre de 2024 y un 55% la extensión de la zona afectada. Lo contaron
+
+::: press
+- [Bloomberg](https://www.bloomberg.com/news/articles/2026-02-17/climate-change-made-deadly-valencia-floods-more-intense)
+- [Scientific American](https://www.scientificamerican.com/article/how-climate-change-made-deadly-floods-in-spain-even-worse/)
+- [Le Figaro](https://www.lefigaro.fr/sciences/pluies-intenses-crues-devastatrices-l-impact-du-rechauffement-climatique-dans-les-inondations-a-valence-20260217)
+- [La Repubblica](https://www.repubblica.it/green-and-blue/2026/02/17/news/le_alluvioni_di_valencia_del_2024_amplificate_dall_impatto_umano_sul_clima-425164916/)
+- [Euronews](https://www.euronews.com/green/2026/02/19/valencias-deadly-flood-still-haunts-spain-would-it-have-happened-in-a-fossil-fuel-free-wor)
+- [El País](https://elpais.com/clima-y-medio-ambiente/2026-02-17/dentro-de-la-tormenta-mas-monstruosa-asi-disparo-el-cambio-climatico-la-dana-de-valencia.html)
+- [RTVE](https://www.rtve.es/noticias/20260217/cambio-climatico-aumento-intensidad-dana-valencia-segun-estudio-del-csic/16942443.shtml)
+:::
+
+[Toda la cobertura en medios](talks.qmd#media)
+:::
+::::
+
+:::::

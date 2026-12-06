@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -27,36 +30,19 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
 <link href="./favicon.png" rel="icon" type="image/png">
+<script src="site_libs/clipboard/clipboard.min.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-158031087360bce0ff56dc785ce39e06.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6e92b4d48982aaf95d5d56cbf03b9af8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 50,
-  "keyboard-shortcut": [
-    "f",
-    "/",
-    "s"
-  ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -71,98 +57,37 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
-<style>html{ scroll-behavior: smooth; }</style>
-<script type="text/javascript" src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;display=swap">
 
 
-<link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
-      <div class="navbar-container container-fluid">
-      <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Carlos Calvo-Sancho</span>
-    </a>
-  </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-  <span class="navbar-toggler-icon"></span>
-</button>
-          <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./about.html" aria-current="page"> 
-<span class="menu-text">About</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./research.html"> 
-<span class="menu-text">Research</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./posts/index.html"> 
-<span class="menu-text">Blog</span></a>
-  </li>  
-</ul>
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item compact">
-    <a class="nav-link" href="mailto:carlos.calvo@csic.es"> <i class="bi bi-envelope" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/ccalvosa"> <i class="bi bi-github" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/ccalvos"> <i class="bi bi-linkedin" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/meteozgz"> <i class="bi bi-twitter" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
-</ul>
-          </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools">
-</div>
-      </div> <!-- /container-fluid -->
-    </nav>
-</header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul class="collapse">
-  <li><a href="#short-bio" id="toc-short-bio" class="nav-link active" data-scroll-target="#short-bio">Short Bio</a></li>
-  <li><a href="#research-interests" id="toc-research-interests" class="nav-link" data-scroll-target="#research-interests">Research Interests</a></li>
-  <li><a href="#current-position" id="toc-current-position" class="nav-link" data-scroll-target="#current-position">Current Position</a></li>
-  <li><a href="#previous-positions" id="toc-previous-positions" class="nav-link" data-scroll-target="#previous-positions">Previous Positions</a></li>
-  <li><a href="#education" id="toc-education" class="nav-link" data-scroll-target="#education">Education</a></li>
-  <li><a href="#teaching-supervision" id="toc-teaching-supervision" class="nav-link" data-scroll-target="#teaching-supervision">Teaching &amp; Supervision</a></li>
-  <li><a href="#languages" id="toc-languages" class="nav-link" data-scroll-target="#languages">Languages</a></li>
-  <li><a href="#memberships" id="toc-memberships" class="nav-link" data-scroll-target="#memberships">Memberships</a></li>
-  <li><a href="#contact" id="toc-contact" class="nav-link" data-scroll-target="#contact">Contact</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
+<header class="site-header column-screen">
+  <a class="site-name" href="index.html">Carlos Calvo-Sancho</a>
+  <nav class="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="research.html">Research</a></li>
+      <li><a href="publications.html">Publications</a></li>
+      <li><a href="talks.html">Talks &amp; media</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="files/CarlosCalvoSancho_CV.pdf">CV</a></li>
+      <li><a class="lang-switch" href="es/index.html" hreflang="es" lang="es" title="Ver en español">ES</a></li>
+    </ul>
+  </nav>
+</header>
+<script src="js/site.js" defer=""></script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -183,172 +108,84 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="short-bio" class="level2">
-<h2 class="anchored" data-anchor-id="short-bio">Short Bio</h2>
 <div class="grid">
-<div class="g-col-12 g-col-md-4">
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="images/foto2.jpeg" class="rounded img-fluid quarto-figure quarto-figure-center figure-img" style="width:100.0%"></p>
-</figure>
-</div>
+<div class="g-col-12 g-col-md-4 portrait">
+<p><img src="images/portrait.jpg" class="img-fluid" alt="Carlos Calvo-Sancho in a red fleece in front of snow-covered mountains."></p>
 </div>
 <div class="g-col-12 g-col-md-8">
-<p>I am a <strong>postdoctoral researcher</strong> at the Spanish National Research Council (CSIC), based at the <a href="https://www.uv.es/uvweb/desertification-research-centre/en/desertification-research-centre-1285894590702.html">Desertification Research Centre (CIDE, CSIC-UV-GVA)</a> in Valencia, where I work within the <strong>DOWNBURST</strong> project on the detection, physical processes, and climate change attribution of extreme convective wind gusts. From September 2026 I will continue at CIDE as a <strong>Juan de la Cierva Postdoctoral Fellow</strong> (JDC2024-055355-I).</p>
-<p>My research focuses on <strong>severe convection</strong> and its links to <strong>climate change</strong> — supercells, hail, convectively-driven extreme wind gusts, and tropical-like cyclones over the North Atlantic and the Mediterranean. I combine convection-permitting numerical simulations (HARMONIE-AROME, WRF-ARW), reanalysis-based ingredients diagnostics, and pseudo-global warming experiments to quantify how anthropogenic climate change is reshaping high-impact convective weather.</p>
-<p>I hold an <strong>International PhD in Physics — Meteorology</strong> from the University of Valladolid (October 2024), funded by an FPI fellowship from the Spanish Ministry of Science. I am co-founder of the <a href="https://twitter.com/Supercelulas">Spanish Supercell and Hail citizen science project</a>, which collects reports of supercells and large hail across Spain to bridge observational gaps and study how severe storm dynamics are evolving in a warming world.</p>
+<p>I am a postdoctoral researcher at the Spanish National Research Council (CSIC), based at the <a href="https://www.uv.es/uvweb/desertification-research-centre/en/desertification-research-centre-1285894590702.html">Desertification Research Centre (CIDE, CSIC-UV-GVA)</a> in Valencia, where I have been a Juan de la Cierva Postdoctoral Fellow (JDC2024-055355-I) since September 2026. I keep working within the DOWNBURST project on the detection, physical processes and climate change attribution of extreme convective wind gusts.</p>
+<p>I hold an International PhD in Physics (Meteorology) from the University of Valladolid (2024), funded by an FPI fellowship from the Spanish Ministry of Science, and I co-founded the <a href="./research.html#supercelulas">Spanish Supercell and Hail project</a>.</p>
+<p><a href="files/CarlosCalvoSancho_CV.pdf">Download my CV (PDF)</a></p>
 </div>
 </div>
-</section>
-<section id="research-interests" class="level2">
-<h2 class="anchored" data-anchor-id="research-interests">Research Interests</h2>
+<section id="positions" class="level2">
+<h2 data-anchor-id="positions">Positions</h2>
+<div class="entries">
 <ul>
-<li>Severe convection: supercells, large hail, convective wind gusts</li>
-<li>Climate change attribution of high-impact weather events</li>
-<li>Tropical and subtropical transitions in the North Atlantic</li>
-<li>Mediterranean cyclones and Medicanes</li>
-<li>Convection-permitting numerical weather prediction (HARMONIE-AROME, WRF)</li>
-<li>Pseudo-global warming methodologies</li>
-<li>Citizen science for severe weather observations</li>
+<li><span class="when">Sep 2026 – Aug 2028</span> <strong>Juan de la Cierva Postdoctoral Fellow</strong> <span class="where">CIDE (CSIC-UV-GVA), Valencia</span></li>
+<li><span class="when">Sep 2025 – Aug 2026</span> <strong>Postdoctoral Researcher</strong>, DOWNBURST project (PROMETEO CIPROM/2023/38) <span class="where">CIDE (CSIC-UV-GVA), Valencia</span></li>
+<li><span class="when">Oct 2024 – Aug 2025</span> <strong>FPI Postdoctoral Researcher</strong> <span class="where">University of Valladolid, Department of Applied Mathematics, Segovia</span></li>
+<li><span class="when">Sep 2021 – Oct 2024</span> <strong>FPI Predoctoral Researcher</strong> <span class="where">University of Valladolid, Department of Applied Mathematics, Segovia</span></li>
+<li><span class="when">Feb – May 2020</span> <strong>Intern</strong> <span class="where">AEMET, Catalonia office, Barcelona</span></li>
 </ul>
+</div>
 </section>
-<section id="current-position" class="level2">
-<h2 class="anchored" data-anchor-id="current-position">Current Position</h2>
-<p><strong>Postdoctoral Researcher</strong> · <em>since September 2025</em><br>
-Centro de Investigaciones sobre Desertificación (CIDE, CSIC-UV-GVA), Valencia, Spain<br>
-DOWNBURST project — PROMETEO Grant CIPROM/2023/38 (Generalitat Valenciana)</p>
-<p><strong>Juan de la Cierva Postdoctoral Fellow</strong> · <em>from September 2026</em><br>
-Spanish Ministry of Science (Ref: JDC2024-055355-I)</p>
-</section>
-<section id="previous-positions" class="level2">
-<h2 class="anchored" data-anchor-id="previous-positions">Previous Positions</h2>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Period</th>
-<th>Position</th>
-<th>Institution</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Oct 2024 – Aug 2025</td>
-<td>FPI Postdoctoral Researcher (POP stage)</td>
-<td>Univ. of Valladolid — Dept. of Applied Mathematics, Segovia</td>
-</tr>
-<tr class="even">
-<td>Sep 2021 – Oct 2024</td>
-<td>FPI Predoctoral Researcher</td>
-<td>Univ. of Valladolid — Dept. of Applied Mathematics, Segovia</td>
-</tr>
-<tr class="odd">
-<td>Feb 2020 – May 2020</td>
-<td>Intern</td>
-<td>AEMET — Cataluña delegation, Barcelona</td>
-</tr>
-</tbody>
-</table>
-<section id="research-stays" class="level3">
-<h3 class="anchored" data-anchor-id="research-stays">Research Stays</h3>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Period</th>
-<th>Centre</th>
-<th>Topic</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Mar – Apr 2026</td>
-<td>Servicio Meteorológico Nacional (SMN), Buenos Aires, Argentina</td>
-<td>Downburst detection algorithms in radar data</td>
-</tr>
-<tr class="even">
-<td>Dec 2025 – Mar 2026</td>
-<td>Instituto Pirenaico de Ecología (IPE-CSIC), Zaragoza</td>
-<td>Climate change attribution of the 2024 Valencia floods</td>
-</tr>
-<tr class="odd">
-<td>Nov 2024 – Feb 2025</td>
-<td>Centro de Investigaciones sobre Desertificación (CIDE-CSIC), Valencia</td>
-<td>Climate change attribution of the 2024 Valencia floods</td>
-</tr>
-<tr class="even">
-<td>Sep – Dec 2023</td>
-<td>National Center for Atmospheric Research (NCAR), Boulder, CO, USA</td>
-<td>Secondary circulation in the tropical transition of Hurricane Ophelia</td>
-</tr>
-<tr class="odd">
-<td>Dec 2022 – Feb 2023</td>
-<td>Agencia Estatal de Meteorología (AEMET), Madrid</td>
-<td>Sub-km HARMONIE-AROME simulations</td>
-</tr>
-</tbody>
-</table>
-</section>
+<section id="research-stays" class="level2">
+<h2 data-anchor-id="research-stays">Research stays</h2>
+<div class="entries">
+<ul>
+<li><span class="when">Mar – Apr 2026</span> <strong>Servicio Meteorológico Nacional (SMN)</strong>, Buenos Aires, Argentina <span class="where">Downburst detection algorithms in radar data. Host: Mercedes Poggi</span></li>
+<li><span class="when">Dec 2025 – Mar 2026</span> <strong>Instituto Pirenaico de Ecología (IPE-CSIC)</strong>, Zaragoza <span class="where">Climate change attribution of the 2024 Valencia floods. Host: Dr César Azorín-Molina</span></li>
+<li><span class="when">Nov 2024 – Feb 2025</span> <strong>CIDE (CSIC-UV-GVA)</strong>, Moncada, Valencia <span class="where">Climate change attribution of the 2024 Valencia floods. Host: Dr César Azorín-Molina</span></li>
+<li><span class="when">Sep – Dec 2023</span> <strong>National Center for Atmospheric Research (NCAR)</strong>, Boulder, USA <span class="where">Secondary circulation in the tropical transition of Hurricane Ophelia. Host: Dr Richard Rotunno</span></li>
+<li><span class="when">Dec 2022 – Feb 2023</span> <strong>Agencia Estatal de Meteorología (AEMET)</strong>, Madrid <span class="where">Sub-kilometre HARMONIE-AROME simulations. Host: Dr Yolanda Luna Rico</span></li>
+</ul>
+</div>
 </section>
 <section id="education" class="level2">
-<h2 class="anchored" data-anchor-id="education">Education</h2>
-<p><strong>International PhD in Physics — Meteorology</strong> · University of Valladolid · 2024<br>
-<em>Thesis on tropical transitions in the North Atlantic and numerical modelling.</em></p>
-<p><strong>MSc in Geographic Information Systems and Remote Sensing</strong> · University of Zaragoza · 2021</p>
-<p><strong>MSc in Meteorology</strong> · University of Barcelona · 2020</p>
-<p><strong>BSc in Geography and Spatial Planning</strong> · University of Zaragoza · 2019</p>
-</section>
-<section id="teaching-supervision" class="level2">
-<h2 class="anchored" data-anchor-id="teaching-supervision">Teaching &amp; Supervision</h2>
-<section id="university-teaching" class="level3">
-<h3 class="anchored" data-anchor-id="university-teaching">University Teaching</h3>
-<p>Approximately <strong>90 hours</strong> of teaching practice at the University of Valladolid — Campus María Zambrano (Segovia, Spain).</p>
+<h2 data-anchor-id="education">Education</h2>
+<div class="entries">
 <ul>
-<li><em>Estadística, Sistemas de Información y Nuevas Tecnologías</em> — Academic years 2023/24, 2024/25</li>
-<li><em>Cálculo de Probabilidades y Estadística</em> — Academic years 2022/23, 2023/24, 2024/25</li>
+<li><span class="when">2024</span> <strong>International PhD in Physics, Meteorology</strong> <span class="where">University of Valladolid. Thesis on tropical transitions in the North Atlantic and numerical modelling</span></li>
+<li><span class="when">2021</span> <strong>MSc in Geographic Information Systems and Remote Sensing</strong> <span class="where">University of Zaragoza</span></li>
+<li><span class="when">2020</span> <strong>MSc in Meteorology</strong> <span class="where">University of Barcelona</span></li>
+<li><span class="when">2019</span> <strong>BSc in Geography and Spatial Planning</strong> <span class="where">University of Zaragoza</span></li>
+</ul>
+</div>
+</section>
+<section id="teaching-and-supervision" class="level2">
+<h2 data-anchor-id="teaching-and-supervision">Teaching and supervision</h2>
+<p>About 90 hours of university teaching at the University of Valladolid, Campus María Zambrano (Segovia):</p>
+<ul>
+<li><em>Estadística, Sistemas de Información y Nuevas Tecnologías</em> (2023/24, 2024/25)</li>
+<li><em>Cálculo de Probabilidades y Estadística</em> (2022/23, 2023/24, 2024/25)</li>
+</ul>
+<section id="phd-students" class="level3">
+<h3 data-anchor-id="phd-students">PhD students</h3>
+<ul>
+<li><strong>Pablo Gómez-Plasencia</strong>: <em>Tropical cyclones from tropical transitions impacting the North Atlantic: dynamic analysis and risk evaluation under future climate.</em> Co-supervised with Dr J. J. González-Alemán and Dr M. L. Martín. Expected defence 2027.</li>
+<li><strong>Mengyao Chen</strong>: Santiago Grisolía fellow. Co-supervised with Dr César Azorín-Molina. Started November 2026.</li>
 </ul>
 </section>
-<section id="phd-supervision" class="level3">
-<h3 class="anchored" data-anchor-id="phd-supervision">PhD Supervision</h3>
+<section id="msc-theses" class="level3">
+<h3 data-anchor-id="msc-theses">MSc theses</h3>
 <ul>
-<li><strong>Pablo Gómez-Plasencia</strong> — <em>Tropical cyclones from tropical transitions impacting the North Atlantic: dynamic analysis and risk evaluation under future climate</em>. Co-supervised with Dr.&nbsp;J. J. González-Alemán &amp; Dra. M. L. Martín. Ongoing — expected defence 2027.</li>
-<li><strong>PhD student to be hired</strong> under the Santiago Grisolia fellowship. Co-supervised with Dr.&nbsp;César Azorín-Molina. Expected start October 2026.</li>
+<li><strong>U. Intxausti Montoro</strong>: <em>Análisis del papel de la orografía en las inundaciones asociadas a la DANA del 29 de octubre de 2024.</em> Co-supervised with Dr M. Sastre Marugán and Dr M. L. Martín. Defended July 2026.</li>
 </ul>
 </section>
-<section id="msc-supervision" class="level3">
-<h3 class="anchored" data-anchor-id="msc-supervision">MSc Supervision</h3>
-<ul>
-<li><strong>U. Intxausti Montoro</strong> — <em>Análisis del papel de la orografía en las inundaciones asociadas a la DANA del 29 de octubre de 2024</em>. Co-supervised with Dr.&nbsp;M. Sastre Marugan &amp; Dra. M. L. Martín. Expected defence June 2026.</li>
-</ul>
-</section>
-</section>
-<section id="languages" class="level2">
-<h2 class="anchored" data-anchor-id="languages">Languages</h2>
-<p>Spanish (native) · English (full professional proficiency) · Italian (basic)</p>
 </section>
 <section id="memberships" class="level2">
-<h2 class="anchored" data-anchor-id="memberships">Memberships</h2>
-<ul>
-<li>Spanish Climatological Society (AEC) — <em>since 2015</em></li>
-<li>European Geosciences Union (EGU) — <em>since 2018</em></li>
-<li>American Geophysical Union (AGU) — <em>since 2023</em></li>
-<li>Spanish Meteorological Association (AME) — <em>since 2025</em></li>
-</ul>
+<h2 data-anchor-id="memberships">Memberships</h2>
+<p>Spanish Climatological Society (AEC, since 2015), European Geosciences Union (EGU, since 2018), American Geophysical Union (AGU, since 2023) and Spanish Meteorological Association (AME, since 2025).</p>
+</section>
+<section id="languages" class="level2">
+<h2 data-anchor-id="languages">Languages</h2>
+<p>Spanish (native), English (full professional proficiency), Italian (basic).</p>
 </section>
 <section id="contact" class="level2">
-<h2 class="anchored" data-anchor-id="contact">Contact</h2>
-<p><a href="mailto:carlos.calvo@csic.es">carlos.calvo@csic.es</a> · CIDE-CSIC, Ctra. Moncada-Náquera km 4.5, 46113 Moncada (Valencia), Spain</p>
-<p>You can also reach me through any of the social links at the bottom of this page.</p>
-<hr>
-<p><em>Last updated: April 2026.</em> <a href="files/CarlosCalvoSancho_CV.pdf">Download CV (PDF)</a></p>
+<h2 data-anchor-id="contact">Contact</h2>
+<p><a href="mailto:carlos.calvo@csic.es">carlos.calvo@csic.es</a><br>
+CIDE-CSIC, Ctra. Moncada-Náquera km 4.5, 46113 Moncada (Valencia), Spain</p>
 
 
 </section>
@@ -356,13 +193,6 @@ Spanish Ministry of Science (Ref: JDC2024-055355-I)</p>
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
-    const icon = "";
-    const anchorJS = new window.AnchorJS();
-    anchorJS.options = {
-      placement: 'right',
-      icon: icon
-    };
-    anchorJS.add('.anchored');
     const isCodeAnnotation = (el) => {
       for (const clz of el.classList) {
         if (clz.startsWith('code-annotation-')) {                     
@@ -432,7 +262,8 @@ Spanish Ministry of Science (Ref: JDC2024-055355-I)</p>
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -441,8 +272,69 @@ Spanish Ministry of Science (Ref: JDC2024-055355-I)</p>
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -456,6 +348,7 @@ Spanish Ministry of Science (Ref: JDC2024-055355-I)</p>
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -618,44 +511,54 @@ Spanish Ministry of Science (Ref: JDC2024-055355-I)</p>
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -754,6 +657,9 @@ Spanish Ministry of Science (Ref: JDC2024-055355-I)</p>
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
@@ -764,13 +670,37 @@ Spanish Ministry of Science (Ref: JDC2024-055355-I)</p>
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>Built with <a href="https://quarto.org">Quarto</a></p>
-</div>
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="mailto:carlos.calvo@csic.es">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/ccalvosa">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/ccalvos">
+      <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://twitter.com/meteozgz">
+      <i class="bi bi-twitter-x" role="img" aria-label="X">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
   </div>
 </footer>
 
 
 
 
-<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

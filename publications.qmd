@@ -1,0 +1,33 @@
+---
+title: "Publications"
+subtitle: "Peer-reviewed articles and book chapters"
+include-before-body: _partials/header-en.html
+include-in-header:
+  - text: <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
+listing:
+  id: pubs
+  contents: data/publications.yml
+  template: _templates/publications.ejs
+  sort: false
+  template-params:
+    summary: "{n} peer-reviewed articles since {y}, {f} of them as first author."
+    first: "First author"
+    all: "All"
+    filterLabel: "Filter by topic"
+    chapters: "Book chapters and proceedings"
+    topics:
+      convection: "Severe convection"
+      attribution: "Climate change"
+      tropical: "Tropical cyclones"
+      mediterranean: "Mediterranean cyclones"
+      modelling: "Numerical modelling"
+---
+
+::: {#pubs}
+:::
+
+Full profiles on
+[{{< ai google-scholar >}} Google Scholar](https://scholar.google.com/citations?user=UHzcEtEAAAAJ),
+[{{< ai orcid >}} ORCID](https://orcid.org/0000-0003-2457-9793),
+[Scopus](https://www.scopus.com/authid/detail.uri?authorId=57435464300) and
+[Web of Science](https://www.webofscience.com/wos/author/record/OUI-9468-2025).

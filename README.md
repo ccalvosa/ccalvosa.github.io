@@ -1,17 +1,32 @@
-## ccalvosa.github.io
+# ccalvosa.github.io
 
-This repo hosts my personal website [ccalvosa.github.io](https://ccalvosa.github.io) via GitHub pages. The Jekyll template is [AcademicPages](https://academicpages.github.io/), which was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License. 
+Source of [ccalvosa.github.io](https://ccalvosa.github.io), built with
+[Quarto](https://quarto.org). GitHub Pages serves the rendered `docs/` folder.
 
-I modified the template to my needs. Please feel free to fork this modified version.
+## Layout
 
-# Instructions
+| Path | What it is |
+| --- | --- |
+| `*.qmd` | English pages: home, research, publications, talks & media, about |
+| `es/*.qmd` | Spanish pages, same file names |
+| `data/publications.yml` | Every paper and chapter. The publication lists, counts and topic filters are generated from it |
+| `_templates/` | Listing templates for the publication list and the home page highlights |
+| `_partials/header-*.html` | Site header and menu for each language |
+| `theme.scss` | Colours, type and layout |
+| `js/site.js` | Current-page marker, language switch, publication filter |
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Fork [this repository](https://github.com/academicpages/academicpages.github.io) by clicking the "fork" button in the top right. 
-1. Go to the repository's settings (rightmost item in the tabs that start with "Code", should be below "Unwatch"). Rename the repository "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and create content & metadata (see below -- also see [this set of diffs](http://archive.is/3TPas) showing what files were changed to set up [an example site](https://getorg-testacct.github.io) for a user with the username "getorg-testacct")
-1. Upload any files (like PDFs, .zip files, etc.) to the files/ directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.  
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+## Common edits
 
-See more info at https://academicpages.github.io/
+- **New paper**: add an entry at the top of `data/publications.yml`. Set
+  `featured: true` (and remove it from an older one) to show it on the home page.
+- **Text changes**: edit the page in both `*.qmd` and `es/*.qmd`.
+- **New CV**: replace `files/CarlosCalvoSancho_CV.pdf`.
+
+## Build
+
+```bash
+quarto render     # writes docs/
+quarto preview    # live preview while editing
+```
+
+Commit `docs/` together with the sources; that is what GitHub Pages publishes.

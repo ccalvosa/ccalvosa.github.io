@@ -1,0 +1,14 @@
+<%
+  const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const feat = items.filter(i => i.featured === true);
+%>
+```{=html}
+<ul class="featured">
+<% feat.forEach(i => { %>
+  <li>
+    <span class="venue"><%- i.venue %>, <%- i.year %></span>
+    <a href="https://doi.org/<%- i.doi %>"><%- i.title %></a>
+  </li>
+<% }) %>
+</ul>
+```

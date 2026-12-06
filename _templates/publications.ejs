@@ -1,0 +1,49 @@
+<%
+  const P = templateParams;
+  const esc = s => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const me = "Calvo-Sancho, C.";
+  const bold = s => esc(s).split(me).join("<strong>" + me + "</strong>");
+  const arts = items.filter(i => i.kind === "article");
+  const chaps = items.filter(i => i.kind === "chapter");
+  const nFirst = arts.filter(i => i.first === true).length;
+  const since = Math.min(...arts.map(i => Number(i.year)));
+  const has = (i, k) => (i.topics || []).indexOf(k) !== -1;
+  const byYear = {};
+  arts.forEach(i => (byYear[i.year] = byYear[i.year] || []).push(i));
+  const years = Object.keys(byYear).sort((a, b) => b - a);
+  const summary = P.summary.replace("{n}", arts.length).replace("{f}", nFirst).replace("{y}", since);
+  const pub = i => `
+    <article class="pub" data-topics="${esc((i.topics || []).join(" "))}">
+      <p class="pub-title">${i.doi ? `<a href="https://doi.org/${esc(i.doi)}">${esc(i.title)}</a>` : esc(i.title)}</p>
+      <p class="pub-authors">${bold(i.authors)}</p>
+      <p class="pub-venue"><em>${esc(i.venue)}</em>, ${esc(i.details)}</p>
+      ${(i.first || i.doi) ? `<div class="pub-meta">
+        ${i.first ? `<span class="pub-first">${esc(P.first)}</span>` : ""}
+        ${i.doi ? `<div class="altmetric-embed" data-badge-type="2" data-badge-popover="right" data-hide-no-mentions="true" data-doi="${esc(i.doi)}"></div>` : ""}
+      </div>` : ""}
+    </article>`;
+%>
+```{=html}
+<p class="pub-summary"><%= summary %></p>
+
+<div class="pub-filter" role="group" aria-label="<%= P.filterLabel %>">
+  <button type="button" data-topic="all" aria-pressed="true"><%= P.all %><span><%= arts.length %></span></button>
+<% Object.keys(P.topics).forEach(k => { %>
+  <button type="button" data-topic="<%= k %>" aria-pressed="false"><%= P.topics[k] %><span><%= arts.filter(i => has(i, k)).length %></span></button>
+<% }) %>
+</div>
+
+<div class="pub-articles">
+<% years.forEach(y => { %>
+  <section class="pub-year" aria-label="<%= y %>">
+    <h2 class="year"><%= y %></h2>
+    <div><% byYear[y].forEach(i => { %><%= pub(i) %><% }) %></div>
+  </section>
+<% }) %>
+</div>
+
+<section class="pub-chapters">
+  <h2><%= P.chapters %></h2>
+  <% chaps.forEach(i => { %><%= pub(i) %><% }) %>
+</section>
+```

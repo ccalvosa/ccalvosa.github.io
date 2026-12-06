@@ -1,23 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ccalvosa.github.io/research.html</loc>
-    <lastmod>2026-04-26T13:51:54.107Z</lastmod>
+    <loc>https://ccalvosa.github.io/talks.html</loc>
+    <lastmod>2026-12-06T17:29:37.438Z</lastmod>
   </url>
   <url>
-    <loc>https://ccalvosa.github.io/posts/index.html</loc>
-    <lastmod>2026-04-26T11:41:01.166Z</lastmod>
+    <loc>https://ccalvosa.github.io/publications.html</loc>
+    <lastmod>2026-12-06T17:18:34.899Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ccalvosa.github.io/es/talks.html</loc>
+    <lastmod>2026-12-06T17:29:37.507Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ccalvosa.github.io/es/publications.html</loc>
+    <lastmod>2026-12-06T17:26:48.561Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ccalvosa.github.io/es/about.html</loc>
+    <lastmod>2026-12-06T17:36:15.945Z</lastmod>
   </url>
   <url>
     <loc>https://ccalvosa.github.io/about.html</loc>
-    <lastmod>2026-04-26T12:27:38.681Z</lastmod>
+    <lastmod>2026-12-06T17:36:15.941Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ccalvosa.github.io/es/index.html</loc>
+    <lastmod>2026-12-06T17:36:15.977Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ccalvosa.github.io/es/research.html</loc>
+    <lastmod>2026-12-06T17:29:37.481Z</lastmod>
   </url>
   <url>
     <loc>https://ccalvosa.github.io/index.html</loc>
-    <lastmod>2026-04-26T12:29:26.799Z</lastmod>
+    <lastmod>2026-12-06T17:36:15.965Z</lastmod>
   </url>
   <url>
-    <loc>https://ccalvosa.github.io/projects/index.html</loc>
-    <lastmod>2026-04-26T11:41:01.166Z</lastmod>
+    <loc>https://ccalvosa.github.io/research.html</loc>
+    <lastmod>2026-12-06T17:29:37.419Z</lastmod>
   </url>
 </urlset>

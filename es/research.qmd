@@ -1,0 +1,91 @@
+---
+title: "Investigación"
+subtitle: "Cómo cambia el clima las tormentas que más daño hacen"
+---
+
+Combino simulaciones que resuelven la convección (HARMONIE-AROME, WRF-ARW),
+diagnósticos de los ingredientes de las tormentas a partir de reanálisis y
+experimentos de pseudocalentamiento global para medir cómo el cambio climático
+de origen humano altera los fenómenos convectivos de alto impacto.
+
+## Líneas de investigación
+
+### Convección severa: supercélulas, granizo y reventones
+
+Qué ambientes producen supercélulas y granizo gigante en España, y cómo los
+modelos que resuelven la convección representan estas tormentas y las rachas
+extremas de los reventones, incluido el papel del relieve complejo.
+
+### Atribución de eventos extremos al cambio climático
+
+Atribución por *storylines* de desastres concretos, como el granizo gigante de
+Girona en 2022 o la DANA de Valencia en 2024, volviendo a simularlos en un clima
+sin el calentamiento causado por el ser humano.
+
+### Transiciones tropicales y ciclones del Atlántico Norte
+
+Cómo los ciclones extratropicales se convierten en tormentas de aspecto
+tropical en el Atlántico nororiental, qué tal capturan los modelos ese proceso y
+cómo un clima más cálido lo favorece.
+
+### Ciclones mediterráneos
+
+El papel de la convección profunda en los medicanes, como Ianos (2020),
+estudiado dentro de la Acción COST MedCyclones.
+
+## Proyectos
+
+::: entries
+- [2026–2029]{.when} **SPESSANC: Severe Convective Storms in the Euro-Mediterranean Region.** Investigador principal.
+  [Proyecto especial del ECMWF, CIDE (CSIC-UV-GVA)]{.where}
+- [2024–2028]{.when} **DOWNBURST: Potential effects of anthropogenic climate warming on wind storm hazards** (PROMETEO CIPROM/2023/38).
+  [Generalitat Valenciana. IP: Dr. César Azorín-Molina. 600.000 €]{.where}
+- [2024–2027]{.when} **CONSCIENCE: ciclones tropicales que afectan al Atlántico Norte oriental, análisis dinámico y de riesgo en clima futuro** (PID2023-146344OB-I00).
+  [Agencia Estatal de Investigación. IP: Dra. María Luisa Martín y Dr. Íñigo Gómara. 145.000 €]{.where}
+- [2024–2026]{.when} **RED-CLIMA 2: red española e iberoamericana de variabilidad climática y servicios climáticos** (LINCG24042).
+  [LINCGLOBAL, CSIC. IP: Dr. César Azorín-Molina. 37.500 €]{.where}
+- [2020–2024]{.when} **MEDCYCLONES: red europea sobre ciclones mediterráneos en el tiempo y el clima.**
+  [Acción COST, Comisión Europea. IP: Dr. E. Flaounas (ETH Zúrich) y Dr. S. Davolio (Univ. de Milán). 576.000 €]{.where}
+- [2020–2024]{.when} **IBERCANES: ciclones de transición tropical del Atlántico Norte y su amenaza potencial para la Península Ibérica** (PID2019-105306RB-I00).
+  [Agencia Estatal de Investigación. IP: Dra. María Luisa Martín. 90.000 €]{.where}
+:::
+
+## Proyecto de Supercélulas y Granizo en España {#supercelulas}
+
+Soy cofundador de este proyecto de ciencia ciudadana, que recoge a través de las
+redes sociales avisos de supercélulas y de granizo grande (de 5 cm o más) en
+toda España. Esos avisos cubren huecos del registro observacional y alimentan la
+investigación sobre climatología convectiva, ingredientes de las tormentas y
+atribución de la convección extrema en el Mediterráneo occidental.
+
+Síguelo en [X (@Supercelulas)](https://twitter.com/Supercelulas) o en
+[Bluesky (@supercelulas.bsky.social)](https://bsky.app/profile/supercelulas.bsky.social).
+
+## Becas y contratos
+
+::: entries
+- [2026–2028]{.when} **Contrato postdoctoral Juan de la Cierva** (JDC2024-055355-I)
+  [Ministerio de Ciencia]{.where}
+- [2021–2025]{.when} **Contrato predoctoral FPI**
+  [Ministerio de Ciencia e Innovación, unos 100.000 €]{.where}
+:::
+
+## Premios
+
+::: entries
+- [may. 2025]{.when} **Primer premio de fotografía científica**
+  [Asamblea General de la EGU 2025, Viena]{.where}
+- [ene. 2025]{.when} **Premio joven a la mejor contribución**
+  [Asociación Española de Climatología (AEC 2025), San Lorenzo de El Escorial]{.where}
+- [may. 2023]{.when} **Young Scientist Conference Award**
+  [Sociedad Meteorológica Europea, 11.ª Conferencia Europea de Tormentas Severas]{.where}
+- [oct. 2022]{.when} **Premio joven a la mejor contribución**
+  [Asociación Española de Climatología (AEC 2022), Santiago de Compostela]{.where}
+:::
+
+## Revisión de artículos
+
+Reviso para *Nature Communications*, *Atmospheric Research*, *Weather and
+Climate Dynamics*, *Quarterly Journal of the Royal Meteorological Society*,
+*Weather and Climate Extremes*, *Frontiers in Marine Science* y
+*Scientific Data*.
