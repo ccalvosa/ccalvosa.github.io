@@ -4,12 +4,14 @@ import numpy as np, netCDF4 as nc
 
 base = sys.argv[1]            # path prefix up to the variable name
 out = sys.argv[2]
-d = nc.Dataset(base.format('split')); P = nc.Dataset(base.format('pres'))
+d = nc.Dataset(base.format('split')); P = nc.Dataset(base.format('pres')); G = nc.Dataset(base.format('geop'))
 T = d['t'][0, :, 0, 0].astype(float) - 273.15
 q = d['q'][0, :, 0, 0].astype(float)
 u = d['u'][0, :, 0, 0].astype(float); v = d['v'][0, :, 0, 0].astype(float)
 p = P['pres'][0, :, 0, 0].astype(float) / 100.0
-order = np.argsort(-p); p, T, q, u, v = p[order], T[order], q[order], u[order], v[order]
+zsfc = float(d['z'][0, 0, 0, 0]) / 9.80665
+z = G['z'][0, :, 0, 0].astype(float) / 9.80665 - zsfc      # height above ground, m
+order = np.argsort(-p); p, T, q, u, v, z = p[order], T[order], q[order], u[order], v[order], z[order]
 
 e = q * p / (0.622 + 0.378 * q)                      # vapour pressure, hPa
 lnr = np.log(np.maximum(e, 1e-6) / 6.112)
@@ -56,11 +58,25 @@ sel, last = [], 1e9
 for i in idx:
     if last - p[i] >= 8 or i == idx[-1]:
         sel.append(i); last = p[i]
-env = [{"p": round(float(p[i]), 1), "t": round(float(T[i]), 2), "td": round(float(Td[i]), 2),
+env = [{"p": round(float(p[i]), 1), "z": int(round(float(z[i]))), "t": round(float(T[i]), 2), "td": round(float(Td[i]), 2),
         "u": round(float(u[i]), 1), "v": round(float(v[i]), 1)} for i in sel]
+
+# Bunkers (2000) storm motion from the full-resolution profile
+def at_z(arr, zz): return float(np.interp(zz, z, arr))
+zz = np.linspace(0, 6000, 121)
+mean = np.array([np.mean([at_z(u, h) for h in zz]), np.mean([at_z(v, h) for h in zz])])
+low = np.array([np.mean([at_z(u, h) for h in np.linspace(0, 500, 11)]), np.mean([at_z(v, h) for h in np.linspace(0, 500, 11)])])
+top = np.array([np.mean([at_z(u, h) for h in np.linspace(5500, 6000, 11)]), np.mean([at_z(v, h) for h in np.linspace(5500, 6000, 11)])])
+shear = top - low
+perp = np.array([shear[1], -shear[0]]) / np.linalg.norm(shear) * 7.5
+rm, lm = mean + perp, mean - perp
 data = {"place": "La Bisbal d'Empordà (41.96 N, 3.04 E)", "time": "2022-08-30 15 UTC",
         "source": "ERA5 model levels", "env": env, "parcel": parcel,
-        "parcel_start_hpa": round(float(pp), 1), "lcl_hpa": round(float(plcl), 1)}
+        "parcel_start_hpa": round(float(pp), 1), "lcl_hpa": round(float(plcl), 1),
+        "bunkers": {"rm": [round(float(rm[0]), 1), round(float(rm[1]), 1)],
+                    "lm": [round(float(lm[0]), 1), round(float(lm[1]), 1)],
+                    "mean": [round(float(mean[0]), 1), round(float(mean[1]), 1)]}}
 open(out, "w").write("window.SOUNDING = " + json.dumps(data, separators=(",", ":")) + ";\n")
+print("bunkers", data["bunkers"], "| 0-6 km bulk shear", round(float(np.linalg.norm(shear)),1), "m/s; z top kept", env[-1]["z"])
 print(len(env), "levels; sfc", env[0], "MU parcel from", round(pp), "hPa, LCL", round(plcl), "hPa")
 print("parcel at 500:", [x for x in parcel if abs(x[0]-500)<1.1], " env T at ~500:", [e for e in env if 480<e['p']<520][:2])

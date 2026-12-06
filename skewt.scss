@@ -99,3 +99,18 @@ h1, .title { font-weight: 700; }
   .key-p::before { border-top: 2px dashed $shelf; }
   .key-cape::before { height: 0.8rem; border: 0; background: rgba(194, 30, 43, 0.2); }
 }
+
+// hodograph inset; height bands in a single blue ramp (dark = near the ground)
+.sk-hodo-bg { fill: #FFFFFF; stroke: $haze; stroke-width: 1; }
+.sk-haxis { stroke: #E3E8EC; stroke-width: 1; }
+.sk-ring { fill: none; stroke: #D5DCE2; stroke-width: 1; stroke-dasharray: 3 3; }
+.sk-htitle { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 13px; font-weight: 600; fill: $shelf; }
+.sk-hlab { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 11px; fill: $shelf-2; }
+.sk-hkm { fill: $shelf; font-weight: 600; }
+.sk-htrace { fill: none; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+.sk-h1 { stroke: #0E2A4F; }
+.sk-h2 { stroke: #22477A; }
+.sk-h3 { stroke: #4F7BB0; }
+.sk-h4 { stroke: #93B2D6; }
+.sk-rm { fill: #FFFFFF; stroke: $shelf; stroke-width: 1.6; }
+.sk-rmlab { fill: $shelf; }
