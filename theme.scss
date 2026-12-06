@@ -129,6 +129,31 @@ a:hover { text-decoration-thickness: 2px; }
   &:hover { border-color: $shelf; }
 }
 
+// Quarto adds its own colour-scheme toggle when there is no navbar; the header has one
+.quarto-color-scheme-toggle-container,
+.quarto-color-scheme-toggle:not(.theme-switch) { display: none !important; }
+
+// Quarto pads every direct child of #quarto-content on wide screens
+#quarto-content > .storm,
+#quarto-content > .skewt-hero { padding-top: 0; }
+
+.theme-switch {
+  font: inherit;
+  line-height: 1;
+  color: $shelf;
+  background: none;
+  border: 1px solid $haze;
+  border-radius: 3px;
+  padding: 0.22rem 0.42rem;
+  cursor: pointer;
+  &:hover { border-color: $shelf; }
+  .bi-sun { display: none; }
+}
+body.quarto-dark .theme-switch {
+  .bi-sun { display: inline; }
+  .bi-moon-stars { display: none; }
+}
+
 // The Quarto title block on inner pages: wide title, radar strip under it
 #title-block-header.quarto-title-block {
   margin-top: 2.5rem;
@@ -328,7 +353,7 @@ a:hover { text-decoration-thickness: 2px; }
       background: $shelf;
       border-color: $shelf;
       color: $cloud;
-      span { color: rgba(255, 255, 255, 0.75); }
+      span { color: rgba($cloud, 0.72); }
     }
   }
 }

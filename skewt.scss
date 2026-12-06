@@ -2,32 +2,49 @@
 
 // Skew-T variant: thermodynamic-diagram paper. Loaded after theme.scss.
 // Ink #1F2A36, paper white, grid #C7D1DA, temperature red, dewpoint green.
-$shelf:     #1F2A36;
-$shelf-2:   #55606B;
-$overcast:  #FFFFFF;
-$cloud:     #F4F6F8;
-$haze:      #D5DCE2;
-$sky:       #22477A;
+$shelf:     #1F2A36 !default;
+$shelf-2:   #55606B !default;
+$overcast:  #FFFFFF !default;
+$cloud:     #F4F6F8 !default;
+$haze:      #D5DCE2 !default;
+$sky:       #22477A !default;
 
-$body-bg: $overcast;
-$body-color: $shelf;
-$body-secondary-color: $shelf-2;
-$link-color: $sky;
-$link-hover-color: darken($sky, 12%);
-$primary: $sky;
-$border-color: $haze;
-$footer-bg: $overcast;
-$footer-fg: $shelf-2;
+$body-bg: $overcast !default;
+$body-color: $shelf !default;
+$body-secondary-color: $shelf-2 !default;
+$link-color: $sky !default;
+$link-hover-color: darken($sky, 12%) !default;
+$primary: $sky !default;
+$border-color: $haze !default;
+$footer-bg: $overcast !default;
+$footer-fg: $shelf-2 !default;
 
-$font-family-sans-serif: "Source Serif 4", Georgia, serif;
-$headings-font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
-$headings-font-weight: 600;
-$line-height-base: 1.65;
+$font-family-sans-serif: "Source Serif 4", Georgia, serif !default;
+$headings-font-family: "Barlow Condensed", "Arial Narrow", sans-serif !default;
+$headings-font-weight: 600 !default;
+$line-height-base: 1.65 !default;
+
+// diagram colours (overridden by skewt-dark.scss)
+$t-red:      #C21E2B !default;
+$td-green:   #1D7F3E !default;
+$grid-iso:   #C7D1DA !default;
+$grid-zero:  #93A4B4 !default;
+$grid-dry:   #E0CDB8 !default;
+$grid-moist: #C9DCCB !default;
+$grid-bar:   #DDE3E8 !default;
+$cape-fill:  rgba(194, 30, 43, 0.13) !default;
+$cape-key:   rgba(194, 30, 43, 0.2) !default;
+$hodo-bg:    #FFFFFF !default;
+$hodo-axis:  #E3E8EC !default;
+$hodo-ring:  #D5DCE2 !default;
+$hodo-1:     #0E2A4F !default;
+$hodo-2:     #22477A !default;
+$hodo-3:     #4F7BB0 !default;
+$hodo-4:     #93B2D6 !default;
 
 /*-- scss:rules --*/
 
-$t-red: #C21E2B;
-$td-green: #1D7F3E;
+@function enc($c) { @return "%23" + str-slice(ie-hex-str($c), 4); }
 
 h1, h2, h3, h4, .title, .site-name, .year, .site-nav, .pub-filter button,
 .entries .when, .dbz-ticks, .sk-lab, .storm-caption, .pub-meta, .featured .venue {
@@ -47,7 +64,7 @@ h1, .title { font-weight: 700; }
 #title-block-header.quarto-title-block .quarto-title::after {
   width: min(15rem, 70%);
   height: 30px;
-  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 30' preserveAspectRatio='none'><g stroke='%23C7D1DA' stroke-width='1'><path d='M-10 30 L20 0M20 30 L50 0M50 30 L80 0M80 30 L110 0M110 30 L140 0M140 30 L170 0M170 30 L200 0M200 30 L230 0M230 30 L260 0'/></g><path d='M120 30 C100 25 85 18 70 12 S40 4 25 0' fill='none' stroke='%231D7F3E' stroke-width='2.2'/><path d='M200 30 C180 24 165 17 150 11 S125 4 115 0' fill='none' stroke='%23C21E2B' stroke-width='2.2'/></svg>") no-repeat left bottom / 100% 100%;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 30' preserveAspectRatio='none'><g stroke='#{enc($grid-iso)}' stroke-width='1'><path d='M-10 30 L20 0M20 30 L50 0M50 30 L80 0M80 30 L110 0M110 30 L140 0M140 30 L170 0M170 30 L200 0M200 30 L230 0M230 30 L260 0'/></g><path d='M120 30 C100 25 85 18 70 12 S40 4 25 0' fill='none' stroke='#{enc($td-green)}' stroke-width='2.2'/><path d='M200 30 C180 24 165 17 150 11 S125 4 115 0' fill='none' stroke='#{enc($t-red)}' stroke-width='2.2'/></svg>") no-repeat left bottom / 100% 100%;
 }
 
 // ---------------------------------------------------------------- the diagram
@@ -60,16 +77,16 @@ h1, .title { font-weight: 700; }
   width: 100%;
   height: clamp(340px, 46vw, 600px);
 }
-.sk-iso { stroke: #C7D1DA; stroke-width: 1; }
-.sk-zero { stroke: #93A4B4; }
-.sk-dry { fill: none; stroke: #E0CDB8; stroke-width: 1; }
-.sk-moist { fill: none; stroke: #C9DCCB; stroke-width: 1; stroke-dasharray: 4 4; }
-.sk-bar { stroke: #DDE3E8; stroke-width: 1; }
+.sk-iso { stroke: $grid-iso; stroke-width: 1; }
+.sk-zero { stroke: $grid-zero; }
+.sk-dry { fill: none; stroke: $grid-dry; stroke-width: 1; }
+.sk-moist { fill: none; stroke: $grid-moist; stroke-width: 1; stroke-dasharray: 4 4; }
+.sk-bar { stroke: $grid-bar; stroke-width: 1; }
 .sk-lab { fill: $shelf-2; font-size: 12px; }
 .sk-t { fill: none; stroke: $t-red; stroke-width: 3; stroke-linejoin: round; }
 .sk-td { fill: none; stroke: $td-green; stroke-width: 3; stroke-linejoin: round; }
 .sk-parcel { fill: none; stroke: $shelf; stroke-width: 1.4; stroke-dasharray: 6 4; }
-.sk-cape { fill: rgba(194, 30, 43, 0.13); stroke: none; }
+.sk-cape { fill: $cape-fill; stroke: none; }
 .sk-barbaxis { stroke: $haze; stroke-width: 1; }
 .sk-barb line { stroke: $shelf; stroke-width: 1.4; stroke-linecap: round; }
 .sk-flag { fill: $shelf; }
@@ -97,20 +114,20 @@ h1, .title { font-weight: 700; }
   .key-t::before { border-color: $t-red; }
   .key-td::before { border-color: $td-green; }
   .key-p::before { border-top: 2px dashed $shelf; }
-  .key-cape::before { height: 0.8rem; border: 0; background: rgba(194, 30, 43, 0.2); }
+  .key-cape::before { height: 0.8rem; border: 0; background: $cape-key; }
 }
 
 // hodograph inset; height bands in a single blue ramp (dark = near the ground)
-.sk-hodo-bg { fill: #FFFFFF; stroke: $haze; stroke-width: 1; }
-.sk-haxis { stroke: #E3E8EC; stroke-width: 1; }
-.sk-ring { fill: none; stroke: #D5DCE2; stroke-width: 1; stroke-dasharray: 3 3; }
+.sk-hodo-bg { fill: $hodo-bg; stroke: $haze; stroke-width: 1; }
+.sk-haxis { stroke: $hodo-axis; stroke-width: 1; }
+.sk-ring { fill: none; stroke: $hodo-ring; stroke-width: 1; stroke-dasharray: 3 3; }
 .sk-htitle { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 13px; font-weight: 600; fill: $shelf; }
 .sk-hlab { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 11px; fill: $shelf-2; }
 .sk-hkm { fill: $shelf; font-weight: 600; }
 .sk-htrace { fill: none; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
-.sk-h1 { stroke: #0E2A4F; }
-.sk-h2 { stroke: #22477A; }
-.sk-h3 { stroke: #4F7BB0; }
-.sk-h4 { stroke: #93B2D6; }
-.sk-rm { fill: #FFFFFF; stroke: $shelf; stroke-width: 1.6; }
+.sk-h1 { stroke: $hodo-1; }
+.sk-h2 { stroke: $hodo-2; }
+.sk-h3 { stroke: $hodo-3; }
+.sk-h4 { stroke: $hodo-4; }
+.sk-rm { fill: $hodo-bg; stroke: $shelf; stroke-width: 1.6; }
 .sk-rmlab { fill: $shelf; }

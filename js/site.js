@@ -13,6 +13,19 @@
     sw.setAttribute("href", href.replace(/[^/]*$/, file));
   }
 
+  // dark mode: Quarto keeps the choice; this button only asks it to switch
+  var tsw = document.querySelector(".theme-switch");
+  function syncTheme() {
+    if (tsw) tsw.setAttribute("aria-pressed", String(document.body.classList.contains("quarto-dark")));
+  }
+  if (tsw) {
+    tsw.addEventListener("click", function () {
+      if (window.quartoToggleColorScheme) window.quartoToggleColorScheme();
+      syncTheme();
+    });
+    syncTheme();
+  }
+
   var filter = document.querySelector(".pub-filter");
   if (!filter) return;
   var buttons = filter.querySelectorAll("button");

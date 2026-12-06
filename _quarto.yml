@@ -35,7 +35,10 @@ website:
 
 format:
   html:
-    theme: theme.scss
+    theme:
+      light: theme.scss
+      dark: [theme.scss, theme-dark.scss]
+    respect-user-color-scheme: true
     toc: false
     smooth-scroll: false
     anchor-sections: false

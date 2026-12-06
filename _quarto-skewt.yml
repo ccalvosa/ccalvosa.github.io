@@ -8,7 +8,9 @@ project:
 
 format:
   html:
-    theme: [theme.scss, skewt.scss]
+    theme:
+      light: [theme.scss, skewt.scss]
+      dark: [theme.scss, skewt.scss, skewt-dark.scss]
     include-in-header:
       - text: |
           <meta name="robots" content="noindex">
