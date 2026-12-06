@@ -9,7 +9,6 @@ reanalysis-based diagnostics of storm ingredients and pseudo-global warming
 experiments to measure how anthropogenic climate change alters high-impact
 convective weather.
 
-::: {.content-visible when-profile="skewt"}
 ::: {.column-page .research-photo}
 ```{=html}
 <figure class="panorama">
@@ -20,7 +19,6 @@ convective weather.
   <figcaption>Photo: Carlos Calvo-Sancho</figcaption>
 </figure>
 ```
-:::
 :::
 
 ## Lines of research

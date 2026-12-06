@@ -11,21 +11,6 @@ listing:
   sort: false
 ---
 
-:::: {.content-hidden when-profile="skewt"}
-```{=html}
-<div class="storm">
-  <img src="../images/supercell-2400.jpg"
-       srcset="../images/supercell-1200.jpg 1200w, ../images/supercell-2400.jpg 2400w"
-       sizes="100vw" width="2400" height="652"
-       alt="Una tormenta con una nube en repisa baja y una cortina de precipitación sobre campos llanos; el sol se cuela bajo la base de la nube.">
-  <p class="credit">Foto: Carlos Calvo-Sancho</p>
-</div>
-<div class="dbz" role="img" aria-label="Escala de colores de reflectividad radar de 5 a 70 dBZ"></div>
-<div class="dbz-ticks" aria-hidden="true"><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span><span>35</span><span>40</span><span>45</span><span>50</span><span>55</span><span>60</span><span>65</span><span>70</span></div>
-```
-::::
-
-:::: {.content-visible when-profile="skewt"}
 ```{=html}
 <figure class="skewt-hero">
   <svg id="skewt" role="img" aria-label="Diagrama Skew-T del perfil de ERA5 en La Bisbal d'Empordà el 30 de agosto de 2022 a las 15 UTC, con una capa superficial muy cálida y húmeda y una gran área de CAPE."></svg>
@@ -34,7 +19,6 @@ listing:
 <script src="../js/sounding.js"></script>
 <script src="../js/skewt.js" defer></script>
 ```
-::::
 
 ::::: wrap
 

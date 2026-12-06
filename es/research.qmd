@@ -8,7 +8,6 @@ diagnósticos de los ingredientes de las tormentas a partir de reanálisis y
 experimentos de pseudocalentamiento global para medir cómo el cambio climático
 de origen humano altera los fenómenos convectivos de alto impacto.
 
-::: {.content-visible when-profile="skewt"}
 ::: {.column-page .research-photo}
 ```{=html}
 <figure class="panorama">
@@ -19,7 +18,6 @@ de origen humano altera los fenómenos convectivos de alto impacto.
   <figcaption>Foto: Carlos Calvo-Sancho</figcaption>
 </figure>
 ```
-:::
 :::
 
 ## Líneas de investigación

@@ -8,6 +8,8 @@ project:
     - js/site.js
     - images/supercell-1200.jpg
     - images/supercell-2400.jpg
+    - js/sounding.js
+    - js/skewt.js
     - files/CarlosCalvoSancho_CV.pdf
 
 website:
@@ -36,8 +38,8 @@ website:
 format:
   html:
     theme:
-      light: theme.scss
-      dark: [theme.scss, theme-dark.scss]
+      light: [theme.scss, skewt.scss]
+      dark: [theme.scss, skewt.scss, skewt-dark.scss]
     respect-user-color-scheme: true
     toc: false
     smooth-scroll: false
@@ -47,4 +49,4 @@ format:
       - text: |
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap">
+          <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">

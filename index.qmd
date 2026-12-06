@@ -12,21 +12,6 @@ listing:
   sort: false
 ---
 
-:::: {.content-hidden when-profile="skewt"}
-```{=html}
-<div class="storm">
-  <img src="images/supercell-2400.jpg"
-       srcset="images/supercell-1200.jpg 1200w, images/supercell-2400.jpg 2400w"
-       sizes="100vw" width="2400" height="652"
-       alt="A storm with a low shelf cloud and a rain shaft over flat farmland, sunlight breaking through beneath the cloud base.">
-  <p class="credit">Photo: Carlos Calvo-Sancho</p>
-</div>
-<div class="dbz" role="img" aria-label="Radar reflectivity colour scale from 5 to 70 dBZ"></div>
-<div class="dbz-ticks" aria-hidden="true"><span>5</span><span>10</span><span>15</span><span>20</span><span>25</span><span>30</span><span>35</span><span>40</span><span>45</span><span>50</span><span>55</span><span>60</span><span>65</span><span>70</span></div>
-```
-::::
-
-:::: {.content-visible when-profile="skewt"}
 ```{=html}
 <figure class="skewt-hero">
   <svg id="skewt" role="img" aria-label="Skew-T diagram of the ERA5 profile at La Bisbal d'Empordà on 30 August 2022 at 15 UTC, with a very warm, moist surface layer and a large area of CAPE."></svg>
@@ -35,7 +20,6 @@ listing:
 <script src="js/sounding.js"></script>
 <script src="js/skewt.js" defer></script>
 ```
-::::
 
 ::::: wrap
 
