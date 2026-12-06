@@ -8,6 +8,20 @@ diagnósticos de los ingredientes de las tormentas a partir de reanálisis y
 experimentos de pseudocalentamiento global para medir cómo el cambio climático
 de origen humano altera los fenómenos convectivos de alto impacto.
 
+::: {.content-visible when-profile="skewt"}
+::: {.column-page .research-photo}
+```{=html}
+<figure class="panorama">
+  <img src="../images/supercell-2400.jpg"
+       srcset="../images/supercell-1200.jpg 1200w, ../images/supercell-2400.jpg 2400w"
+       sizes="(max-width: 1240px) 100vw, 1240px" width="2400" height="652" loading="lazy"
+       alt="Una tormenta con una nube en repisa baja y una cortina de precipitación sobre campos llanos; el sol se cuela bajo la base de la nube.">
+  <figcaption>Foto: Carlos Calvo-Sancho</figcaption>
+</figure>
+```
+:::
+:::
+
 ## Líneas de investigación
 
 ### Convección severa: supercélulas, granizo y reventones

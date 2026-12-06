@@ -48,7 +48,11 @@ listing:
 [Estudio cómo el cambio climático está transformando las tormentas severas, desde las supercélulas y el granizo gigante hasta los reventones y las inundaciones repentinas, en España y en todo el Mediterráneo.]{.statement}
 :::
 
-::: {}
+::: {.who}
+```{=html}
+<img class="avatar" src="../images/avatar.jpg" width="112" height="112" alt="Carlos Calvo-Sancho delante de un glaciar.">
+```
+
 [**Investigador postdoctoral Juan de la Cierva** en el Centro de Investigaciones sobre Desertificación (CIDE, CSIC-UV-GVA), Valencia]{.role}
 
 ::: links

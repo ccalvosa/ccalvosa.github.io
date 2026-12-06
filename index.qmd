@@ -49,7 +49,11 @@ listing:
 [I study how climate change is reshaping severe thunderstorms, from supercells and giant hail to downbursts and flash floods, in Spain and across the Mediterranean.]{.statement}
 :::
 
-::: {}
+::: {.who}
+```{=html}
+<img class="avatar" src="images/avatar.jpg" width="112" height="112" alt="Carlos Calvo-Sancho in front of a glacier.">
+```
+
 [**Juan de la Cierva postdoctoral fellow** at the Desertification Research Centre (CIDE, CSIC-UV-GVA), Valencia]{.role}
 
 ::: links

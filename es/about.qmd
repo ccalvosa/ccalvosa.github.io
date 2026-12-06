@@ -5,7 +5,7 @@ title: "Sobre mí"
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-4 .portrait}
-![](../images/portrait.jpg){fig-alt="Carlos Calvo-Sancho con un forro polar rojo delante de unas montañas nevadas."}
+![](../images/profile.jpg){fig-alt="Carlos Calvo-Sancho, desenfocado, delante de un glaciar y unas montañas."}
 :::
 
 ::: {.g-col-12 .g-col-md-8}

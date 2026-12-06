@@ -6,7 +6,7 @@ include-before-body: _partials/header-en.html
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-4 .portrait}
-![](images/portrait.jpg){fig-alt="Carlos Calvo-Sancho in a red fleece in front of snow-covered mountains."}
+![](images/profile.jpg){fig-alt="Carlos Calvo-Sancho, out of focus, in front of a glacier and mountains."}
 :::
 
 ::: {.g-col-12 .g-col-md-8}

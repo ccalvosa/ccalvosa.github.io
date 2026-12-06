@@ -7,6 +7,7 @@ project:
   resources:
     - js/site.js
     - images/supercell-1200.jpg
+    - images/supercell-2400.jpg
     - files/CarlosCalvoSancho_CV.pdf
 
 website:

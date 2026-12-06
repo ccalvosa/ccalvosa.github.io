@@ -9,6 +9,20 @@ reanalysis-based diagnostics of storm ingredients and pseudo-global warming
 experiments to measure how anthropogenic climate change alters high-impact
 convective weather.
 
+::: {.content-visible when-profile="skewt"}
+::: {.column-page .research-photo}
+```{=html}
+<figure class="panorama">
+  <img src="images/supercell-2400.jpg"
+       srcset="images/supercell-1200.jpg 1200w, images/supercell-2400.jpg 2400w"
+       sizes="(max-width: 1240px) 100vw, 1240px" width="2400" height="652" loading="lazy"
+       alt="A storm with a low shelf cloud and a rain shaft over flat farmland, sunlight breaking through beneath the cloud base.">
+  <figcaption>Photo: Carlos Calvo-Sancho</figcaption>
+</figure>
+```
+:::
+:::
+
 ## Lines of research
 
 ### Severe convection: supercells, hail and downbursts

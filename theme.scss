@@ -417,3 +417,27 @@ a:hover { text-decoration-thickness: 2px; }
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; }
 }
+
+// ------------------------------------------------------------------ photos
+.intro .who {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.4rem 1.1rem;
+  align-items: center;
+  .avatar {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    grid-row: 1;
+  }
+  .role { margin: 0; }
+  > :not(.avatar):not(p:first-of-type) { grid-column: 1 / -1; }
+  .links { margin-top: 0.8rem; }
+}
+.research-photo { margin: 2rem 0 0.5rem; }
+.panorama {
+  margin: 0;
+  img { display: block; width: 100%; height: auto; border-radius: 3px; }
+  figcaption { font-size: 0.85rem; color: $shelf-2; margin-top: 0.4rem; }
+}
